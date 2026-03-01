@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Leonardo de Oliveira Arboleya | Portfólio</title>
+</head>
+
+<body>
+    <div class="particulas"></div>
+
+
+    <nav class="navegacao">
+        <ul class="menu">
+            <li>
+                <a href="#inicio" class="menu-link">Inicio</a>
+            </li>
+            <li>
+                <a href="#sobre" class="menu-link">Sobre</a>
+            </li>
+            <li>
+                <a href="#projetos" class="menu-link">Projetos</a>
+            </li>
+            <li>
+                <a href="#contatos" class="menu-link">Contato</a>
+            </li>
+        </ul>
+    </nav>
+
+    <main id="inicio" class="cabecalho">
+        <img src="./img/Leo.jpg" alt="Foto de Leonardo de Oliveira Arboleya" class="foto-perfil">
+        <h1>Leonardo de Oliveira Arboleya</h1>
+        <p class="cabecalho-sub-titulo">Desenvolvedor</p>
+    </main>
+
+    <section id="sobre" class="sobre">
+        <h2 class="sobre-titulo">Sobre Mim</h2>
+        <div class="sobre-caixa">
+            <p class="sobre-paragrafo">
+                Olá! Eu sou o Leonardo de Oliveira Arboleya, tenho 18 anos e sou apaixonado por tecnologia e
+                audiovisual. Atualmente curso Tecnólogo em Análise e Desenvolvimento de Sistemas na Universidade São
+                Judas Tadeu (Mooca-SP), com previsão de conclusão em 2027. Já atuei como auxiliar de professor no Kumon
+                (2024) e como editor de vídeo e fotógrafo na Lucca Produções (2025), experiências que me ajudaram a
+                desenvolver proatividade, organização, trabalho em equipe e habilidade para aprender rápido. Meu
+                objetivo é unir essas duas áreas — TI e criação de conteúdo visual — em projetos que façam diferença,
+                entregando resultados com qualidade e criatividade. Se você busca alguém comprometido e em constante
+                evolução, vamos conversar!
+            </p>
+        </div>
+    </section>
+
+    <section id="projetos" class="projetos">
+        <h2 class="projetos-titulo">Meus Projetos</h2>
+        <div class="prpjetos-caixa">
+
+            <div class="projetos-card">
+                <img src="./img/site.jpg" alt="Prpjeto 1" class="projetos-imagem">
+                <div class="caixa-textos-projeto">
+                    <h3 class="info-projetos">Primeiro site | Primeiro trabalho de faculddade</h3>
+                    <p class="paragrafo-projetos">Site de apresentação pessoal para trabalho academico - currículo
+                        online
+                    </p>
+                </div>
+            </div>
+
+            <div class="projetos-card">
+                <img src="./img/site.jpg" alt="Prpjeto 1" class="projetos-imagem">
+                <div class="caixa-textos-projeto">
+                    <h3 class="info-projetos">Primeiro site | Primeiro trabalho de faculddade</h3>
+                    <p class="paragrafo-projetos">Site de apresentação pessoal para trabalho academico - currículo
+                        online
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="projetos-card">
+                <img src="./img/site.jpg" alt="Prpjeto 1" class="projetos-imagem">
+                <div class="caixa-textos-projeto">
+                    <h3 class="info-projetos">Primeiro site | Primeiro trabalho de faculddade</h3>
+                    <p class="paragrafo-projetos">Site de apresentação pessoal para trabalho academico - currículo
+                        online
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contatos" class="contatos">
+        <h2 class="contatos-titulo">Entre em Contatos</h2>
+
+        <form class="formulario-contato" id="formulario" onsubmit="enviarWhats(event)">
+            <div class="grupo-form">
+                <input placeholder="Nome" class="campo-form" id="nome">
+            </div>
+
+            <div class="grupo-form">
+                <textarea class="campo-form" placeholder="Digite sua Mensagem" rows="6" id="mensagem"></textarea>
+            </div>
+
+            <button type="submit" class="botao-form">Enviar WhatsApp</button>
+        </form>
+
+        </div>
+    </section>
+
+    <script>
+        function enviarWhats(event) {
+            event.preventDefault()
+
+            const nome = document.getElementById('nome').value;
+            const mensagem = document.getElementById('mensagem').value;
+            const telefone = '5511985258930'
+
+            const texto = `Olá! Me chamo ${nome}, ${mensagem}`
+            const msgFormatada = encodeURIComponent(texto)
+
+            const url = `https://wa.me/${telefone}?text=${msgFormatada}`
+
+            console.log(url)
+
+            window.open(url, '_blamk')
+
+        }
+
+    </script>
+
+</body>
+
+</html>
